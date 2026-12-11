@@ -1,0 +1,173 @@
+[0m18:02:39.781558 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3D5A7F260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3D5935220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3D5C52F60>]}
+
+
+============================== 18:02:39.786546 | 553df6a4-a851-457e-9a25-60082d5c9db5 ==============================
+[0m18:02:39.786546 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:02:39.787080 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Lenovo.DESKTOP-1O4DOK7\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m18:02:39.788370 [debug] [MainThread]: Tracking: tracking
+[0m18:02:39.806361 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Lenovo.DESKTOP-1O4DOK7\.dbt
+[0m18:04:05.378440 [debug] [MainThread]: Starter project path: C:\furqonmz\.venv\Lib\site-packages\dbt\include\starter_project
+[0m18:04:05.401006 [info ] [MainThread]: Setting up your profile.
+[0m18:06:56.059526 [info ] [MainThread]: Profile olist_dbt written to C:\Users\Lenovo.DESKTOP-1O4DOK7\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m18:06:56.062393 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m18:06:56.063390 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m18:06:56.063390 [info ] [MainThread]: python version: 3.12.10
+[0m18:06:56.064386 [info ] [MainThread]: python path: C:\furqonmz\.venv\Scripts\python.exe
+[0m18:06:56.065055 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m18:06:56.097972 [info ] [MainThread]: Using profiles dir at C:\Users\Lenovo.DESKTOP-1O4DOK7\.dbt
+[0m18:06:56.098968 [info ] [MainThread]: Using profiles.yml file at C:\Users\Lenovo.DESKTOP-1O4DOK7\.dbt\profiles.yml
+[0m18:06:56.098968 [info ] [MainThread]: Using dbt_project.yml file at C:\furqonmz\data_engineer\Data_Engineer\Assignment_Day22_DBT\olist_dbt\dbt_project.yml
+[0m18:06:56.100267 [info ] [MainThread]: adapter type: postgres
+[0m18:06:56.101192 [info ] [MainThread]: adapter version: 1.11.0
+[0m18:06:56.231352 [info ] [MainThread]: Configuration:
+[0m18:06:56.232413 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:06:56.233146 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m18:06:56.233684 [info ] [MainThread]: Required dependencies:
+[0m18:06:56.234194 [debug] [MainThread]: Executing "git --help"
+[0m18:06:56.363816 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:06:56.363816 [debug] [MainThread]: STDERR: "b''"
+[0m18:06:56.364816 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:06:56.365101 [info ] [MainThread]: Connection:
+[0m18:06:56.365101 [info ] [MainThread]:   host: jdbc:postgresql://ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech:5432/dbt?sslmode=require
+[0m18:06:56.366132 [info ] [MainThread]:   port: 5432
+[0m18:06:56.366674 [info ] [MainThread]:   user: neondb_owner
+[0m18:06:56.367126 [info ] [MainThread]:   database: dbt
+[0m18:06:56.367576 [info ] [MainThread]:   schema: raw
+[0m18:06:56.368027 [info ] [MainThread]:   connect_timeout: 10
+[0m18:06:56.368478 [info ] [MainThread]:   role: None
+[0m18:06:56.368931 [info ] [MainThread]:   search_path: None
+[0m18:06:56.369380 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:06:56.369837 [info ] [MainThread]:   sslmode: None
+[0m18:06:56.370837 [info ] [MainThread]:   sslcert: None
+[0m18:06:56.371307 [info ] [MainThread]:   sslkey: None
+[0m18:06:56.372000 [info ] [MainThread]:   sslrootcert: None
+[0m18:06:56.373001 [info ] [MainThread]:   application_name: dbt
+[0m18:06:56.373751 [info ] [MainThread]:   autocommit: False
+[0m18:06:56.374625 [info ] [MainThread]:   retries: 1
+[0m18:06:56.375497 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m18:06:56.781416 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:06:56.887132 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:06:56.888164 [debug] [MainThread]: On debug: select 1 as id
+[0m18:06:56.888164 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:06:56.894113 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "jdbc:postgresql://ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech:5432/dbt?sslmode=require" to address: Name or service not known
+
+[0m18:06:56.894113 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m18:06:56.895145 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m18:06:56.895145 [debug] [MainThread]: On debug: No close available on handle
+[0m18:06:56.895145 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:06:56.896140 [info ] [MainThread]: [31m1 check failed:[0m
+[0m18:06:56.897108 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "jdbc:postgresql://ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech:5432/dbt?sslmode=require" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:06:56.898609 [info ] [MainThread]: Your new dbt project "olist_dbt" was created!
+Initialized new project in C:\furqonmz\data_engineer\Data_Engineer\Assignment_Day22_DBT\olist_dbt\olist_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:06:56.900794 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m18:06:56.902794 [debug] [MainThread]: Command `dbt init` succeeded at 18:06:56.902794 after 257.34 seconds
+[0m18:06:56.902794 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:06:56.902794 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3D54D6480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3D5787920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3D5AA3770>]}
+[0m18:06:56.903791 [debug] [MainThread]: Flushing usage events
+[0m18:06:58.559920 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:10:53.331921 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000293B37AF7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000293B14CDFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000293B520E960>]}
+
+
+============================== 18:10:53.336910 | a40df283-b670-4c96-98a0-2e249d377ee0 ==============================
+[0m18:10:53.336910 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:10:53.336910 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Lenovo.DESKTOP-1O4DOK7\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m18:10:53.337909 [debug] [MainThread]: Tracking: tracking
+[0m18:10:53.355859 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m18:10:53.356857 [info ] [MainThread]: python version: 3.12.10
+[0m18:10:53.357572 [info ] [MainThread]: python path: C:\furqonmz\.venv\Scripts\python.exe
+[0m18:10:53.358106 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m18:10:53.424903 [info ] [MainThread]: Using profiles dir at C:\Users\Lenovo.DESKTOP-1O4DOK7\.dbt
+[0m18:10:53.425295 [info ] [MainThread]: Using profiles.yml file at C:\Users\Lenovo.DESKTOP-1O4DOK7\.dbt\profiles.yml
+[0m18:10:53.426104 [info ] [MainThread]: Using dbt_project.yml file at C:\furqonmz\data_engineer\Data_Engineer\Assignment_Day22_DBT\dbt_project.yml
+[0m18:10:53.426681 [info ] [MainThread]: adapter type: postgres
+[0m18:10:53.427673 [info ] [MainThread]: adapter version: 1.11.0
+[0m18:10:53.428164 [info ] [MainThread]: Configuration:
+[0m18:10:53.428710 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:10:53.429242 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:10:53.429739 [info ] [MainThread]: Required dependencies:
+[0m18:10:53.430220 [debug] [MainThread]: Executing "git --help"
+[0m18:10:53.568602 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:10:53.569599 [debug] [MainThread]: STDERR: "b''"
+[0m18:10:53.569599 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:10:53.570596 [info ] [MainThread]: Connection:
+[0m18:10:53.571222 [info ] [MainThread]:   host: jdbc:postgresql://ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech:5432/dbt?sslmode=require
+[0m18:10:53.571768 [info ] [MainThread]:   port: 5432
+[0m18:10:53.572262 [info ] [MainThread]:   user: neondb_owner
+[0m18:10:53.572733 [info ] [MainThread]:   database: dbt
+[0m18:10:53.573214 [info ] [MainThread]:   schema: raw
+[0m18:10:53.573676 [info ] [MainThread]:   connect_timeout: 10
+[0m18:10:53.574075 [info ] [MainThread]:   role: None
+[0m18:10:53.574748 [info ] [MainThread]:   search_path: None
+[0m18:10:53.575714 [info ] [MainThread]:   keepalives_idle: 0
+[0m18:10:53.576715 [info ] [MainThread]:   sslmode: None
+[0m18:10:53.577712 [info ] [MainThread]:   sslcert: None
+[0m18:10:53.578710 [info ] [MainThread]:   sslkey: None
+[0m18:10:53.579707 [info ] [MainThread]:   sslrootcert: None
+[0m18:10:53.579707 [info ] [MainThread]:   application_name: dbt
+[0m18:10:53.580707 [info ] [MainThread]:   autocommit: False
+[0m18:10:53.581705 [info ] [MainThread]:   retries: 1
+[0m18:10:53.582706 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m18:10:53.972689 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m18:10:54.050447 [debug] [MainThread]: Using postgres connection "debug"
+[0m18:10:54.051445 [debug] [MainThread]: On debug: select 1 as id
+[0m18:10:54.051445 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:10:54.056433 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "jdbc:postgresql://ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech:5432/dbt?sslmode=require" to address: Name or service not known
+
+[0m18:10:54.057429 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m18:10:54.057429 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m18:10:54.058428 [debug] [MainThread]: On debug: No close available on handle
+[0m18:10:54.058428 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:10:54.059424 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m18:10:54.060422 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\furqonmz\data_engineer\Data_Engineer\Assignment_Day22_DBT\dbt_project.yml> not found
+
+[0m18:10:54.061419 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "jdbc:postgresql://ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech:5432/dbt?sslmode=require" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:10:54.065440 [debug] [MainThread]: Command `dbt debug` failed at 18:10:54.065440 after 0.92 seconds
+[0m18:10:54.065440 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:10:54.066435 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000293B55E76B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000293B312DE20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000293B2FF1670>]}
+[0m18:10:54.066435 [debug] [MainThread]: Flushing usage events
+[0m18:10:55.660926 [debug] [MainThread]: An error was encountered while trying to flush usage events
