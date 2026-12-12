@@ -3,7 +3,7 @@ import os
 import pandas as pd
 from sqlalchemy import create_engine, text
 
-db_url = os.getenv("NEON_DBT_URL","postgresql://neondb_owner:npg_f6gXUSWjTr2o@ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech/dbt?sslmode=require&channel_binding=require")
+db_url = os.getenv("NEON_DBT_URL","postgresql://neondb_owner:password@ep-green-wave-aovqedr9-pooler.c-2.ap-southeast-1.aws.neon.tech/dbt?sslmode=require&channel_binding=require")
 engine = create_engine(db_url)
 
 folder_csv = Path(r"C:\\furqonmz\\data_engineer\\Data_Engineer\\Assignment_Day22_DBT\\raw")
