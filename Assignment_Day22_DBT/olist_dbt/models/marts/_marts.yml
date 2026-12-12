@@ -1,0 +1,114 @@
+version : 2
+
+models:
+  - name: fact_orders
+    description: >
+      Fact table utama transaksi olist dataset dengan grain 1 baris per pesanan (order_id).
+      Menggabungkan informasi status dan waktu pesanan dengan ringkasan nilai item, ongkos kirim, serta total pembayaran.
+    columns:
+      - name: order_id
+        description: "Primary key unik untuk setiap pesanan (grain utama tabel fakta)."
+        tests:
+          - unique
+          - not_null
+        
+      - name: customer_id
+        description: "Foreign key yang merujuk ke dim_customers."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customers')
+              field: customer_id
+      
+      - name: order_status
+        description: "Status pesanan (misalnya: delivered, shipped, etc.)."
+        tests:
+          - not_null
+          - accepted_values:
+              values:
+                - delivered
+                - shipped
+                - canceled
+                - unavailable
+                - processing
+                - created
+                - approved
+
+      - name: purchased_at
+        description: "Waktu ketika pesanan dibuat oleh pelanggan."
+        tests:
+          - not_null
+      
+      - name: delivered_at
+        description: "Waktu ketika pesanan diterima oleh pelanggan (null jika belum/tidak diterkirim)."
+
+      - name: total_items
+        description: "Jumlah total item dalam satu pesanan."
+        tests:
+          - not_null
+      
+      - name: items_subtotal
+        description: "Total harga seluruh produk dalam pesanan sebelum ongkos kirim (BRL)."
+
+      - name: freight_value
+        description: "Total biaya pengiriman seluruh item dalam pesanan (BRL)."
+
+      - name: order_total_value
+        description: "Total nilai pesanan gabungan antara harga item dan biaya pengiriman (BRL)."
+
+      - name: total_payment_value
+        description: "Total nominal pembayaran yang tercatat untuk pesanan tersebut (BRL)."
+      
+  - name: dim_customers
+    descriptions:
+      Dimension table pelanggan olist dataset dengan grain 1 baris per customer_id.
+      Menyimpan atribut lokasi geografis pelanggan untuk analisis wilayah.
+    columns:
+      - name: customer_id
+        description: "Primary key pelanggan per pesanan yang berelasi dengan fact_orders."
+        tests:
+          - unique
+          - not_null
+        
+      - name: customer_unique_id
+        description: "Identifier unik pelanggan lintas pesanan untuk analisis repeat order."
+        tests:
+          - not_null
+      
+      - name: city
+        description: "Nama kota pelanggan yang sudah distandarisasi."
+      
+      - name: state
+        description: "Kode negara bagian Brasil (2 huruf kapital, misal: SP, RJ, MG)."
+
+      - name: zip_code_prefix
+        description: "Lima digit awal kode pos pelanggan."
+  
+  - name: dim_products
+    description:
+      Dimension table katalog produk olist dataset dengan grain 1 baris per product_id.
+      dilengkapi nama kategori dalam bahasa Portugis dan terjemahan bahasa Inggris.
+    columns:
+      - name: product_id
+        description: "Primary key unik untuk setiap produk."
+        tests:
+          - unique
+          - not_null
+      
+      - name: category_name_pt
+        description: "Nama kategori produk asli dalam bahasa Portugis."
+
+      - name: category_name_en
+        description: "Nama kategori produk yang sudah diterjemahkan ke bahasa Inggris."
+
+      - name: weight_g
+        description: "Berat produk dalam satuan gram."
+
+      - name: length_cm
+        description: "Panjang kemasan produk dalam sentimeter."
+
+      - name: height_cm
+        description: "Tinggi kemasan produk dalam sentimeter."
+
+      - name: width_cm
+        description: "Lebar kemasan produk dalam sentimeter."
